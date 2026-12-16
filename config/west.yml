@@ -9,15 +9,12 @@ manifest:
     - name: gpeye
       url-base: https://github.com/GPeye
   projects:
-    - name: eyelash_sofle
-      url: https://github.com/satinP/zmk-sofle
-      revision: main
     - name: mario-peripheral-animation
       remote: gpeye
       revision: main
     - name: zmk
       remote: zmkfirmware
-      revision: main
+      revision: v0.3
       import: app/west.yml
   self:
     path: config
