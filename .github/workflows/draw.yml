@@ -7,9 +7,12 @@ on:
       - .github/workflows/draw.yml
       - keymap_drawer.config.yaml
 
+permissions:
+  contents: read
+
 jobs:
   draw:
-    uses: caksoylar/keymap-drawer/.github/workflows/draw-zmk.yml@main
+    uses: caksoylar/keymap-drawer/.github/workflows/draw-zmk.yml@467abe2a2fee3a1ec1658d8c3fe33d1cc562b53c # main, 2026-10-27
     with:
       destination: "artifact"
       fail_on_error: ${{ fromJSON(true) }}
@@ -19,6 +22,7 @@ jobs:
   # job publishes them on an automation branch, then merges its pull request.
   publish:
     needs: draw
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -28,12 +32,12 @@ jobs:
       COMMIT_MSG: "[Draw] ${{ github.event.head_commit.message || 'Redraw keymaps' }}"
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v7
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           token: ${{ github.token }}
 
       - name: Download generated drawings
-        uses: actions/download-artifact@v8
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
           name: drawings
           path: keymap-drawer
