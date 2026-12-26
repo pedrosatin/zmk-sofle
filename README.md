@@ -1,11 +1,12 @@
-## This was first a fork of [zmk-sofle](https://github.com/a741725193/zmk-sofle) but I have since made it my own.
+# ZMK config for my Sofle keyboard
 
-You can learn more about ZMK here: https://zmk.dev and about the setup of the Sofle keyboard here: https://zmk.dev/docs/user-setup
+My [ZMK](https://zmk.dev) firmware configuration for the split Sofle keyboard. GitHub Actions builds the firmware and redraws the map below when the keymap changes.
 
-The list of keycodes: https://zmk.dev/docs/keymaps/list-of-keycodes
+<img src="keymap-drawer/eyelash_sofle.svg" alt="Current key map, one drawing per layer">
 
-Keymaps can also be generated via interface using https://nickcoutsos.github.io/keymap-editor
+To make your own:
 
-## Current key map
+- **Start here.** Follow the [ZMK user setup](https://zmk.dev/docs/user-setup) to create your configuration and flash the keyboard.
+- **Change keys visually.** Use the [Keymap Editor](https://nickcoutsos.github.io/keymap-editor), or edit the files with the [list of keycodes](https://zmk.dev/docs/keymaps/list-of-keycodes).
 
-<img src="keymap-drawer/eyelash_sofle.svg">
+This started as a fork of [a741725193/zmk-sofle](https://github.com/a741725193/zmk-sofle), and I have since made it my own.
