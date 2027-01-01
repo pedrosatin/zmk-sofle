@@ -12,7 +12,7 @@ permissions:
 
 jobs:
   draw:
-    uses: caksoylar/keymap-drawer/.github/workflows/draw-zmk.yml@467abe2a2fee3a1ec1658d8c3fe33d1cc562b53c # main, 2026-10-27
+    uses: caksoylar/keymap-drawer/.github/workflows/draw-zmk.yml@2877f9235aedeb49a8affe79b002ccaf92c4dde2 # main, 2026-10-27
     with:
       destination: "artifact"
       fail_on_error: ${{ fromJSON(true) }}
